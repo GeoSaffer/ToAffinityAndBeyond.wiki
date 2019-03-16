@@ -4,7 +4,7 @@ With this app you can manage the CPU cores/Affinity used by other applications. 
 
 **ToAffinityAndBeyond** uses a settings.json file, where you can specify the process titles and affinity you want them to use.
 
-Please have a look at the [How To](https://github.com/GeoSaffer/ToAffinityAndBeyond/wiki/How-To) Page to get started.
+Please have a look at the [Getting Started](https://github.com/GeoSaffer/ToAffinityAndBeyond/wiki/Getting-started) Page to get started.
 
 The latest version can be found [here](https://github.com/GeoSaffer/ToAffinityAndBeyond/releases)
 
