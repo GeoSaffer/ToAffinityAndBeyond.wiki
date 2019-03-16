@@ -1,8 +1,8 @@
-The settings file has 2 main sections, **TimedInterval**_(in seconds)_ and a **ProcessTitleList** that requires an _Title_ and a _PreferedAffninty_.
+The settings file has 2 main sections, **TimedInterval**_(in seconds)_ and a **ProcessTitleList** that requires a _Title_ and a _PreferedAffninty_.
 
 ## Example 1
 
-Managing a single applications affinity to a single core.
+Setting a single applications affinity to a single core.
 * Setting the interval to check to every 15 seconds.
 * Setting the Title to "notepad"
 * Setting the PreferredAffinity to 0
@@ -15,7 +15,7 @@ Managing a single applications affinity to a single core.
 
 ## Example 2
 
-Managing a single applications affinity to multiple cores.
+Setting a single applications affinity to multiple cores.
 * Setting the interval to check to every 15 seconds.
 * Setting the Title to "notepad"
 * Setting the PreferredAffinity to 0, 2 and 4
