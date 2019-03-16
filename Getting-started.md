@@ -17,3 +17,7 @@ If the program found a process with the Title that you have set in the settings.
 
 ![FoundEntry](https://github.com/GeoSaffer/ToAffinityAndBeyond/blob/master/Screenshots/EntryFoundAndSet.png)
 
+
+
+When you need to make changes to settings.json file, there is no need to restart the program, it will pickup the changes by itself after you save your changes.
+
