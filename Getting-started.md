@@ -4,9 +4,16 @@
 
 **3.** [Configure]() the settings.json file.
 
-**4.** Run ToAffninityAndBeyond.exe
-
-If all goes well and you have configured the settings.json file correctly, then you should start seeing some entries in the command window.
+**4.** Run **_ToAffinityAndBeyond.exe_**
 
 
+If all goes well and you have configured the settings.json file correctly, then you should start seeing something like the image below.
+
+![startup](https://github.com/GeoSaffer/ToAffinityAndBeyond/blob/master/Screenshots/startup.png)
+
+
+
+If the program found a process with the Title that you have set in the settings.json file and the Affinity is not the same as you specified, then you will see something similar to the image below.
+
+![FoundEntry](https://github.com/GeoSaffer/ToAffinityAndBeyond/blob/master/Screenshots/EntryFoundAndSet.png)
 
